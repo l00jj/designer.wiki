@@ -9,3 +9,9 @@
 
 <img width="554" alt="image" src="https://github.com/l00jj/designer/assets/25047890/a1dec39e-4017-4614-b7f0-ec4d3b806825">
 
+
+```text
+/dream prompt:A young beautiful professional Chinese girl is sitting in a high-end office, with a brand new wooden high-end desk in front of her, dressed up a nice suit, advanced office environment, a dim light scene,  a huge depth of field, ((picture shows a full-face portrait of the girl)), Dslr photography, Cinematic light, captured by AU-EVA1::3.6 black and white style:Photographic seed:2213818539
+```
+
+<img width="558" alt="image" src="https://github.com/l00jj/designer/assets/25047890/eebcd097-83dd-4cdc-b9ce-27f3546f6736">
