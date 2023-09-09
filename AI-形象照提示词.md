@@ -29,10 +29,20 @@ Prompt: exquisite facial features,shiny skin,full body,(partially underwater sho
 hands folded 类深思状
 sitting Premium leather armchair 总裁椅
 
+```text
+/dream 
+prompt:a young beautiful girl, exquisite chinese girl facial features, beautiful eye, wearing nice professional business suit, in high-end office, a brand new wooden high-end desk in front of her, sitting Premium leather armchair, advanced office environment, hands folded, many details Office style, dim light scene and dark, huge depth of field, ((picture shows a full-face portrait of the girl)), High Detail, Dslr photography, Cinematic light, HDR raw photo, realistic, sharp focus, captured by Canon, black and white::0.85
+negative_prompt:(asian:0.45), correct finger deformity with surgery, lowres, error, cropped, worst quality, low quality, jpeg artifacts, out of frame, watermark, signature, deformed, ugly, mutilated, disfigured, extra limbs, face cut, head cut, extra fingers, extra arms, poorly drawn face, mutation, bad proportions, malformed limbs, mutated hands, fused fingers, long neck, illustration, painting, drawing, art, sketch
+style:Photographic
+```
+<img width="280" alt="image" src="https://github.com/l00jj/designer/assets/25047890/3d2e8d33-82cc-4439-b753-75a88498c9f2">
+
 
 ```text
 /dream 
-prompt:a young beautiful girl, exquisite chinese girl facial features, beautiful eye, wearing nice professional business suit, in high-end office, a brand new wooden high-end desk in front of her, sitting Premium leather armchair, advanced office environment, many details Office style, dim light scene, dark, huge depth of field, ((picture shows a full-face portrait of the girl)), High Detail, Dslr photography, Cinematic light, HDR raw photo, realistic, sharp focus, captured by Canon, (black and white:0.45)
-negative_prompt:Correct finger deformity with surgery, lowres, error, cropped, worst quality, low quality, jpeg artifacts, out of frame, watermark, signature, deformed, ugly, mutilated, disfigured, text, extra limbs, face cut, head cut, extra fingers, extra arms, poorly drawn face, mutation, bad proportions, cropped head, malformed limbs, mutated hands, fused fingers, long neck, illustration, painting, drawing, art, sketch
+prompt: a young chinese beautiful girl, exquisite chinese girl facial features, beautiful eye, wearing nice professional business suit, high-end office indoor, a brand wooden high-end desk in front of girl, sitting Premium leather armchair, (shows a full-face:1.5), (Jewelry model:0.55), advanced office environment, hands folded, many details Office style, dim light scene and dark, Cinematic light, huge depth of field, sharp focus on face, Master masterpieces, Boutique, black and white::0.85, film style, captured by Canon, Portrait photography, High Detail, Dslr photography, HDR raw photo, realistic, Ultra High detail, HD, 8k
+negative_prompt:(asian:0.45), correct finger deformity with surgery, lowres, error, cropped, worst quality, low quality, jpeg artifacts, out of frame, watermark, signature, deformed, ugly, mutilated, disfigured, extra limbs, face cut, head cut, extra fingers, extra arms, poorly drawn face, mutation, bad proportions, malformed limbs, mutated hands, fused fingers, long neck, illustration, painting, drawing, art, sketch
 style:Photographic
-```text
+```
+斜低视、坐桌子 seed:1489376951
+大头 seed:589720714 
