@@ -61,3 +61,12 @@ seed:2859043216
 
 seed:2213818539
 <img width="280" alt="image" src="https://github.com/l00jj/designer/assets/25047890/09fa4e1e-660e-4f7e-bb09-500296d268c4">
+
+
+随性性更大，但可能细节更多
+```text
+/dream 
+prompt: UHD, exquisite chinese girl facial features, a young fashion chinese girl, realistic face, beautiful eye, wealthy young lady, luxurious lifestyle, (shows full-face:1.5), wearing glamorous professional business suit, luxurious and advanced office environment, rich indoor office details, a wooden high-end desk in front of girl, sitting Premium leather armchair, dim light scene and dark, cinematic lighting, Large aperture effect, Master masterpieces, black and white::0.85
+negative_prompt:(asian:0.5), correct finger deformity with surgery, lowres, cropped, worst quality, deformed, ugly, mutilated, disfigured, extra fingers, extra arms, poorly drawn face, mutation, bad proportions, malformed limbs, mutated hands
+style:Photographic
+```
