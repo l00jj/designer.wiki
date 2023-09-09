@@ -70,3 +70,12 @@ prompt: UHD, exquisite chinese girl facial features, a young fashion chinese gir
 negative_prompt:(asian:0.5), correct finger deformity with surgery, lowres, cropped, worst quality, deformed, ugly, mutilated, disfigured, extra fingers, extra arms, poorly drawn face, mutation, bad proportions, malformed limbs, mutated hands
 style:Photographic
 ```
+
+https://civitai.com/models/129830/fudukimix
+```
+chinese girl,(kawaii:1),(looking at viewer:1), focused, masterpiece, best quality, highres,8k, intricate, elegant, highly detailed,dynamic lighting,(blurry background:1)
+BREAK
+extremely detailed eyes and face and skin,(symmetrical clear eyes:1), (slim face:1.2)
+BREAK
+She is dressed in a well-fitted navy blue blazer and a white silk blouse, showcasing her professional yet fashionable sense of style. Her legs are elegantly crossed, revealing a pair of black high heels that add a touch of sophistication. In this scene, she leans back slightly in the chair, one arm casually draped over the backrest while the other rests on the armrest. Her laptop is placed on a minimalist desk in front of her, with a few neatly arranged documents. The office is adorned with large windows that offer a view of a bustling cityscape, creating a serene and focused atmosphere.
+```
