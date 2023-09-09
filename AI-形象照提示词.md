@@ -37,12 +37,24 @@ style:Photographic
 ```
 <img width="280" alt="image" src="https://github.com/l00jj/designer/assets/25047890/3d2e8d33-82cc-4439-b753-75a88498c9f2">
 
-
+斜低视、坐桌子 seed:1489376951
+大头 seed:589720714 
 ```text
 /dream 
-prompt: a young chinese beautiful girl, exquisite chinese girl facial features, beautiful eye, wearing nice professional business suit, high-end office indoor, a brand wooden high-end desk in front of girl, sitting Premium leather armchair, (shows a full-face:1.5), (Jewelry model:0.55), advanced office environment, hands folded, many details Office style, dim light scene and dark, Cinematic light, huge depth of field, sharp focus on face, Master masterpieces, Boutique, black and white::0.85, film style, captured by Canon, Portrait photography, High Detail, Dslr photography, HDR raw photo, realistic, Ultra High detail, HD, 8k
+prompt: a young chinese fashion girl, exquisite chinese girl facial features, realistic face, beautiful eye, wearing nice professional business suit, high-end office indoor, a brand wooden high-end desk in front of girl, sitting Premium leather armchair, (shows a full-face:1.5), (Jewelry model:0.55), advanced office environment, hands folded, many details Office style, dim light scene and dark, Cinematic light, huge depth of field, sharp focus on face, Master masterpieces, Boutique, black and white::0.85, film style, captured by Canon, Portrait photography, Rich in detail, Dslr photography, HDR raw photo, realistic, Ultra High detail, HD, 8k
 negative_prompt:(asian:0.45), correct finger deformity with surgery, lowres, error, cropped, worst quality, low quality, jpeg artifacts, out of frame, watermark, signature, deformed, ugly, mutilated, disfigured, extra limbs, face cut, head cut, extra fingers, extra arms, poorly drawn face, mutation, bad proportions, malformed limbs, mutated hands, fused fingers, long neck, illustration, painting, drawing, art, sketch
 style:Photographic
 ```
-斜低视、坐桌子 seed:1489376951
-大头 seed:589720714 
+<img width="276" alt="image" src="https://github.com/l00jj/designer/assets/25047890/9f6a5b07-cfc5-4c7b-a92c-0a7a25827217">
+
+
+Large aperture effect 高景深
+huge depth of field 高景深
+```text
+/dream 
+prompt: a young fashion chinese girl, exquisite chinese girl facial features, realistic face, beautiful eye, wealthy young lady, luxurious lifestyle, (shows full-face:1.5), wearing glamorous professional business suit, luxurious and advanced office environment, rich indoor office details, a wooden high-end desk in front of girl, sitting Premium leather armchair, dim light scene and dark, cinematic lighting, Large aperture effect, Master masterpieces, UHD, black and white::0.85
+negative_prompt:(asian:0.5), correct finger deformity with surgery, lowres, cropped, worst quality, deformed, ugly, mutilated, disfigured, extra fingers, extra arms, poorly drawn face, mutation, bad proportions, malformed limbs, mutated hands
+style:Photographic
+```
+seed:2859043216
+<img width="276" alt="image" src="https://github.com/l00jj/designer/assets/25047890/ace22540-eb87-4cb4-a31e-87f2159ee901">
