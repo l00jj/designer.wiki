@@ -73,7 +73,8 @@ style:Photographic
 
 https://civitai.com/models/129830/fudukimix
 ```
-chinese girl,(kawaii:1),(looking at viewer:1), focused, masterpiece, best quality, highres,8k, intricate, elegant, highly detailed,dynamic lighting,(blurry background:1)
+/dream 
+prompt: chinese girl,(kawaii:1),(looking at viewer:1), focused, masterpiece, best quality detailed, dynamic lighting, (blurry background:1)
 BREAK
 extremely detailed eyes and face and skin,(symmetrical clear eyes:1), (slim face:1.2)
 BREAK
