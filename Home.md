@@ -5,3 +5,7 @@ spline 在线3D动画工具
 
 turbosquid 3D 模型站
 https://www.turbosquid.com/3d-models/3d-people-character-model-1522543
+
+波形动画介绍
+https://pudding.cool/2018/02/waveforms/
+
