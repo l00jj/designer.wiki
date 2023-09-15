@@ -17,3 +17,8 @@ https://zhuanlan.zhihu.com/p/148760721
 
 ## three.js webgl 美团大神给 小鹿线 学生 讲课
 https://www.bilibili.com/video/BV1VT4y117g3/?p=7&vd_source=2719babbd12a9e183b4e6c0c9610b55f
+
+
+# 游戏相关博客
+浅墨的游戏编程 https://www.zhihu.com/column/game-programming
+> 高品质后处理：十种故障艺术(Glitch Art)算法的总结与实现 https://zhuanlan.zhihu.com/p/148256756
