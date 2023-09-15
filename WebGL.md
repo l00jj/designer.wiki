@@ -10,7 +10,10 @@ https://zhuanlan.zhihu.com/p/148760721
 
 <img width="356" alt="image" src="https://github.com/l00jj/designer/assets/25047890/467114dd-9347-40d0-8431-8c031ac813e7">
 
-# 马赛克效果
+## 马赛克效果
 教程：https://juejin.cn/post/6844903935686213640
 
 <img width="318" alt="image" src="https://github.com/l00jj/designer/assets/25047890/771ada46-e224-4b6d-8368-2bfed4019f93">
+
+## three.js webgl 美团大神给 小鹿线 学生 讲课
+https://www.bilibili.com/video/BV1VT4y117g3/?p=7&vd_source=2719babbd12a9e183b4e6c0c9610b55f
