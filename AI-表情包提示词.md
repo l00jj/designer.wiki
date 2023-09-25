@@ -1,0 +1,1 @@
+/dream prompt:Emoticon pack, Welsh Corhi Emoticons, 9[cute, expecting, happy, crying, sad, disappointed, shy, heart-felt, eating], Pixar style, 3D, C4D style:Digital Art
