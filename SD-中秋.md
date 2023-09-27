@@ -12,6 +12,8 @@
 <img width="276" alt="image" src="https://github.com/l00jj/designer/assets/25047890/90e4ad58-df20-4876-9eee-4a4f6bf6cbda">
 
 
+
+
 ```text
 /dream prompt:chinese style, garden, ((light gold:1.2)), ((one moon)), Bridge, small bridge flowing water, ((paper carving style)), abg, overlook, Aerial View, east asian architecture, fireworks, scenery, outdoors, night, sky, lantern, banner, pagoda, Osmanthus tree, chrysanthemum, Glowing Rabbit, [[[Red Lantern]]], one girl, paper lantern, holding, instrument, weapon, aerial fireworks, building, facing away, night sky, cloud, mountain, festival, flag, standing, from behind, best quality, highly detailed, Best quality, 8K, 3D rendering, VR5.0 renderer rendering, Unreal Engine 5 rendering seed:2262173837
 ```
@@ -23,3 +25,13 @@
 ```
 
 <img width="276" alt="image" src="https://github.com/l00jj/designer/assets/25047890/c2e60f5e-f958-4a10-9bbc-8265b5ef82c4">
+
+```text
+/dream prompt:(Masterpiece, high quality, best quality, official art, beauty and aesthetics), chinese style, garden, ((light gold)),  ((only one moon)), night, Bridge, small bridge flowing water, pagoda, ((paper carving style)), abg, overlook, Aerial View, east asian architecture, fireworks, scenery, outdoors, sky, lantern, banner, Osmanthus tree, chrysanthemum, Glowing Rabbit, [[[Red Lantern]]], one girl, paper lantern, holding, instrument, weapon, aerial fireworks, building, facing away, night sky, cloud, mountain, festival, flag, standing, from behind, best quality, highly detailed, Best quality, 8K, 3D rendering, VR5.0 renderer rendering, Unreal Engine 5 rendering style:Digital Art negative_prompt:multiple moons
+```
+
+```text
+/dream prompt:chinese style, garden, ((light gold)), (((huge full moon at night))), beauty night sky, palaces of clouds, bridge, small bridge flowing water, pagoda, ((paper carving style)), overlook, Aerial View, east asian architecture, fireworks, scenery, outdoors, lantern, banner, Osmanthus tree, chrysanthemum, a white Rabbit, (red lantern), one girl, paper lantern, holding, instrument, aerial fireworks, building, facing away, cloud, mountain, festival, flag, standing, from behind, (Masterpiece, highly detailed, high quality, best quality, official art, beauty and aesthetics),  8K, 3D rendering, VR5.0 renderer rendering, Unreal Engine 5 rendering style:Photographic seed:4110940630
+```
+
+<img width="277" alt="image" src="https://github.com/l00jj/designer/assets/25047890/59139f9d-6826-4baa-9095-202cdb8b8385">
