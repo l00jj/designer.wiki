@@ -49,3 +49,7 @@
 
 
 /dream prompt:(Masterpiece, high quality, best quality, official art, beauty and aesthetics), big moon a Chinese style Zen background, style of transparency and lightness, Clear and translucent jade ware,[light green and emerald green], Close-Up (CU), the mooncake of food is a digital file with a clear overlay, environment alawareness, soft and rounded forms, best quality, highly detailed, Best quality, 8K, style:Photographic
+
+/dream prompt:clear translucent and lightness jade style, a big moon background, chinese style,  translucent jade, the mooncake of food is a digital file with a clear overlay, soft and rounded forms, highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k
+
+/dream prompt:flowing fluid white jade with flowing lines smooth and soft, a clear translucent and lightness mooncake jade of a clear overlay , highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k
