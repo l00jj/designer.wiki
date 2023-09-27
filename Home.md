@@ -9,3 +9,5 @@ https://www.turbosquid.com/3d-models/3d-people-character-model-1522543
 波形动画介绍
 https://pudding.cool/2018/02/waveforms/
 
+SDXL 如何训练Lora
+https://civitai.com/articles/1771
