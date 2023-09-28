@@ -11,3 +11,6 @@ https://pudding.cool/2018/02/waveforms/
 
 SDXL 如何训练Lora
 https://civitai.com/articles/1771
+
+SD 光效
+https://zhuanlan.zhihu.com/p/652114735
