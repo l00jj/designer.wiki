@@ -44,8 +44,50 @@
 
 
 ```text
+/dream prompt:a clear translucent and lightness mooncake jade of a clear overlay the generative art for stephan style fluid wave with white jade seed:3282297321
+```
+
+<img width="274" alt="image" src="https://github.com/l00jj/designer/assets/25047890/cde07e52-a444-4917-bfe1-e1853d836f95">
+
+```text
+/dream prompt:a clear translucent and lightness mooncake jade of a clear overlay the generative art for stephan style fluid wave with white jade,  soft as a cloud, highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k
+```
+
+<img width="274" alt="image" src="https://github.com/l00jj/designer/assets/25047890/8cda4644-e48d-451c-b3ed-1e1de0548454">
+
+```text
+/dream prompt:a clear translucent and lightness mooncake jade of a clear overlay the generative art for Christopher Nolan style fluid wave with white jade,  soft as a cloud, highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k
+```
+
+<img width="274" alt="image" src="https://github.com/l00jj/designer/assets/25047890/82aff912-e072-41ae-9f12-33df345579bc">
+
+
+```text
+/dream prompt:a clear translucent and lightness mooncake jade of a clear overlay the generative art for Christopher Nolan style fluid wave with white jade, soft as a cloud, highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k
+```
+
+<img width="274" alt="image" src="https://github.com/l00jj/designer/assets/25047890/f3772415-5a6e-4af1-9749-4ee32c3d1126">
+
+
+```text
+/dream prompt:a clear translucent and lightness mooncake jade of a clear overlay the generative art for Christopher Nolan style fluid wave with white jade, soft as a cloud, huge full moon is behind, highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k
+```
+
+<img width="274" alt="image" src="https://github.com/l00jj/designer/assets/25047890/b8bdeac6-80fa-493b-b09f-d460dd1d2947">
+
+```text
+/dream prompt:a clear translucent and lightness mooncake jade of a clear overlay the generative art for Christopher Nolan style fluid wave with white jade, soft as a cloud, light gold, huge full moon is behind, highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k negative_prompt:fire, flames
+```
+
+<img width="274" alt="image" src="https://github.com/l00jj/designer/assets/25047890/c435fc72-86a4-4150-98b1-627617b55d49">
+
+
+
+
+```text
 /dream prompt:chinese style, garden, (light gold), (huge full moon at night), porcelain luster , magnificent palace, paper carving style, Aerial View, east asian architecture, architecture, fireworks, scenery, outdoors, night, sky, paper lantern, holding, aerial fireworks, cloud, mountain, 1 girl, shining diamond rabbit, festival, flag, standing, from behind, best quality, highly detailed, Best quality, 8K, 3D rendering, VR5.0 renderer rendering, Unreal Engine 5 rendering seed:1063083788
 ```
+
 
 
 /dream prompt:(Masterpiece, high quality, best quality, official art, beauty and aesthetics), big moon a Chinese style Zen background, style of transparency and lightness, Clear and translucent jade ware,[light green and emerald green], Close-Up (CU), the mooncake of food is a digital file with a clear overlay, environment alawareness, soft and rounded forms, best quality, highly detailed, Best quality, 8K, style:Photographic
