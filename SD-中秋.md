@@ -80,18 +80,3 @@
 ```
 
 <img width="274" alt="image" src="https://github.com/l00jj/designer/assets/25047890/c435fc72-86a4-4150-98b1-627617b55d49">
-
-
-
-
-```text
-/dream prompt:chinese style, garden, (light gold), (huge full moon at night), porcelain luster , magnificent palace, paper carving style, Aerial View, east asian architecture, architecture, fireworks, scenery, outdoors, night, sky, paper lantern, holding, aerial fireworks, cloud, mountain, 1 girl, shining diamond rabbit, festival, flag, standing, from behind, best quality, highly detailed, Best quality, 8K, 3D rendering, VR5.0 renderer rendering, Unreal Engine 5 rendering seed:1063083788
-```
-
-
-
-/dream prompt:(Masterpiece, high quality, best quality, official art, beauty and aesthetics), big moon a Chinese style Zen background, style of transparency and lightness, Clear and translucent jade ware,[light green and emerald green], Close-Up (CU), the mooncake of food is a digital file with a clear overlay, environment alawareness, soft and rounded forms, best quality, highly detailed, Best quality, 8K, style:Photographic
-
-/dream prompt:clear translucent and lightness jade style, a big moon background, chinese style,  translucent jade, the mooncake of food is a digital file with a clear overlay, soft and rounded forms, highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k
-
-/dream prompt:flowing fluid white jade with flowing lines smooth and soft, a clear translucent and lightness mooncake jade of a clear overlay , highly-detailed concept art with dramatic lighting style, best quality, hyperdetailed, 8k
