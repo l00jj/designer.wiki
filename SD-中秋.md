@@ -80,3 +80,9 @@
 ```
 
 <img width="274" alt="image" src="https://github.com/l00jj/designer/assets/25047890/c435fc72-86a4-4150-98b1-627617b55d49">
+
+```text
+/dream prompt: The moon, the rabbit, happy Mid-Autumn Festival. Chinese Fairy. Drones fly over style: Digital Art
+```
+
+<img width="149" alt="image" src="https://github.com/l00jj/designer/assets/25047890/5fd0cf8a-0f22-4fe3-8398-db51e94d141f">
