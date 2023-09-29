@@ -16,3 +16,8 @@ close up of a little phoenix bird figure made of beads rising from flames, shine
 , a mooncake on the table, small white rabbit
 
 /dream prompt:background is a huge full moon at bright night, bright environment, the generative art for chinese style, garden, a mooncake on the table, small white rabbit
+
+
+```text
+/dream prompt:colorful clouds like cotton, [the generative art for chinese style clouds:0.75], background is a huge full bright white moon, bright environment, building made of clouds , dream
+```
