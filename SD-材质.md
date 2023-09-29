@@ -10,3 +10,9 @@ close up of a little phoenix bird figure made of beads rising from flames, shine
 ```
 
 <img width="150" alt="image" src="https://github.com/l00jj/designer/assets/25047890/8793e0c9-1c77-46e6-ab32-8abc573e1df9">
+
+```text
+/dream prompt:The word \"Shape\" written with bacteria style:Digital Art width:1344 height:768 aspect:16:9 seed:4133519997
+```
+
+<img width="275" alt="image" src="https://github.com/l00jj/designer/assets/25047890/c6f9d24b-bd62-42b5-86fb-5fba0a3f476d">
