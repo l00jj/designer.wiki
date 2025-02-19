@@ -17,6 +17,7 @@ https://tips.cn.rhino3d.com/2020/07/15/rhino-repair-broken-surface-model/
 
 直接提取曲面边缘曲线： `DupEdge`（提取边缘）或 `DupBorder`（提取边界）  
 提取曲面的结构线（Isocurve）： `ExtractIsocurve`  
+延伸曲面：`ExtendSrf`  
 显示并提取隐藏的边缘： `ShowEdges`  
 
 # 切割面
