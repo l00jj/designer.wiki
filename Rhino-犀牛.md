@@ -7,6 +7,14 @@ https://www.youtube.com/watch?v=OF6AgTJuWuU
 第一步：偏移曲面并形成较小的实体  
 第二步：全选两个不接触的实体  
 第三步：键入 `NonmanifoldMerge` 命令  
+CreateRegions
+
+https://docs.mcneel.com/rhino/mac/help/en-us/commands/nonmanifoldmerge.htm  
+https://docs.mcneel.com/rhino/mac/help/en-us/commands/createregions.htm
+
+https://discourse.mcneel.com/t/what-is-nonmanifoldmerge/5778  
+https://hydraulicdesign.blogspot.com/2010/10/non-manifold-edges.html  
+https://www.itascainternational.com/software/nonmanifoldmerge  
 
 # 破面分析
 
