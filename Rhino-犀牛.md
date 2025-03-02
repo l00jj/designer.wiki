@@ -32,5 +32,11 @@ https://tips.cn.rhino3d.com/2020/07/15/rhino-repair-broken-surface-model/
 延伸曲面：`ExtendSrf`  
 
 
+# 曲型排扣
+1. 制作截面曲线、基准直线、曲面线
+2. 截面 `挤出` 与基准线一样长度的体积
+3. 使用沿曲线流动 `Flow` ，选挤出体，选基准直线，选曲面线，勾选延展s `Stretch`
+
+需要注意，挤出长度需要与基准直线一致，如果有需要再延展Z方向调整，可以选取 `Roadlike`
 
 
